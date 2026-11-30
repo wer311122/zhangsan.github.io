@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>你好世界</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      display: flex; align-items: center; justify-content: center;
+      font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: #fff; text-align: center; min-height: 100vh;
+    }
+    .wrap { padding: 24px; }
+    h1 { font-size: clamp(2.5rem, 10vw, 5rem); font-weight: 800; letter-spacing: .05em; }
+    .sub { margin-top: 16px; font-size: clamp(1rem, 4vw, 1.5rem); opacity: .9; }
+    .badge { margin-top: 32px; display: inline-block; padding: 8px 18px;
+             border: 1px solid rgba(255,255,255,.6); border-radius: 999px; font-size: .9rem; }
+    @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+    h1 span { display: inline-block; animation: float 2.5s ease-in-out infinite; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1><span>👋</span> 你好，世界</h1>
+    <p class="sub">Hello, World! · 这是部署在 GitHub Pages 上的 H5 页面</p>
+    <div class="badge">GitHub Pages · 你好世界</div>
+  </div>
+</body>
+</html>
